@@ -15,7 +15,7 @@ export default class Cheat {
 			kills = arguments[1];
 			score = arguments[2];
 		} else {
-			throw new Error('No object passed or non-exiguous number of arguments passed.');
+			throw new Error('No object passed or exiguous number of arguments passed.');
 		};
 
 		const builder = new DeathStatsPayloadBuilder();
