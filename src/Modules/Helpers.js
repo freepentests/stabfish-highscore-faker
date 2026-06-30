@@ -20,6 +20,8 @@ export default class Helpers {
 		const year = date.getFullYear();
 
 		const string = `${day}-${month}-${year}`; 
+
+		return string;
 	}
 
 	static prompt(question) {
